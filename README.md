@@ -1,6 +1,6 @@
 # assistant-astronom
 
-Demo-Assistent *Astronom* von AIbex AIBOS, Version 0.4.0: poetisch-präzise, beginnt jede Antwort mit „💫 ", rechnet nur mit Sonne und Mond und nennt Sterndaten aus verfügbarem Wissen (z. B. `knowledge-orion`, `aibex-hub/knowledge-scorpio`).
+Demo-Assistent *Astronom* von AIbex AIBOS, Version 0.4.1: poetisch-präzise, beginnt jede Antwort mit „💫 ", rechnet nur mit Sonne und Mond und nennt Sterndaten aus verfügbarem Wissen (z. B. `knowledge-orion`, `aibex-hub/knowledge-scorpio`).
 
 ```bash
 aibos --fetch assistant-astronom
