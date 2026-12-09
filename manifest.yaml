@@ -1,5 +1,5 @@
 name: assistant-astronom
-version: 0.4.1-rc1
+version: 0.4.1
 type: assistant
 description: Demo-Assistent Astronom, rechnet nur mit Sonne und Mond, nennt Sterndaten aus verfügbarem Wissen
 requires:
